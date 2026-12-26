@@ -1,0 +1,60 @@
+---PSX---
+
+Tomb Raider Chronicles		ok. nwm	szt. 1	date: 17-11-2000
+Tomb Raider I		ok. 80zl	szt. 1	date: 25-10-1996
+Tomb Raider III		ok. 50zl	szt. 1	date: 20-11-1998
+Tomb Raider The Last Revelation		ok. 100zl	szt. 1	date: 22-11-1999
+
+---PS2---
+
+Devil May Cry I		ok. 70zl	szt. 1	date: 23-08-2001
+Devil May Cry II		ok. 70zl	szt. 1	date: 25-01-2003
+Lord of The Rings Return of the king		ok. 80zl	szt. 1	date: 05-11-2003
+Tomb Raider Underworld		ok. 70zl	szt. 1	date: 18-11-2008
+
+---PS3---
+
+The last of us 1		ok. nwm	szt. 1	date: 14-06-2013
+
+---PS4---
+
+Assassin's Creed Mirage (2023)		ok. 100zl	szt. 1	date: 05-10-2023
+Assassin's Creed Odyssey (2018)		ok. 60zl	szt. 1	date: 05-10-2018
+Assassin's Creed Syndicate (2015)		ok. 40zl	szt. 1	date: 23-10-2015
+Assassin's Creed Valhalla (2020)		ok. 60zl	szt. 1	date: 10-11-2020
+Devil May Cry IV		ok. 50zl	szt. 1	date: 31-01-2008
+Devil May Cry V		ok. 90zl	szt. 1	date: 08-03-2019
+Shadow of the Tomb Raider		ok. 60zl	szt. 1	date: 14-09-2018
+The last of us 2		ok. 60zl	szt. 1	date: 19-06-2020
+
+---PS5---
+
+Assassin's Creed Shadows (2025)		ok. nwm	szt. 1	date: 20-03-2025
+Grand Theft Auto VI		ok. 400zl	szt. 1	date: 19-11-2026
+
+---Game Boy Color---
+
+Generacja II: Pokémon Silver		ok. nwm	szt. 1	date: 21-11-1999
+
+---Game Boy Advance---
+
+remake'i Gen I: Pokémon FireRed, Pokémon LeafGreen		ok. nwm	szt. 1	date: 29-01-2004
+
+---Nintendo DS---
+
+Generacja IV: Pokémon Diamond, Pokémon Pearl, Pokémon Platinum		ok. 420zl	szt. 1	date: 28-09-2006
+Generacja V: Pokémon Black 2, Pokémon White 2		ok. nwm	szt. 1	date: 23-06-2012
+remake'i Gen II: Pokémon HeartGold, Pokémon SoulSilver		ok. nwm	szt. 1	date: 12-09-2009
+
+---Nintendo 3DS---
+
+Generacja VI: Pokémon X, Pokémon Y		ok. 320zl	szt. 1	date: 12-10-2013
+Generacja VII: Pokémon Sun, Pokémon Moon		ok. 250zl	szt. 1	date: 18-11-2016
+Generacja VII: Pokémon Ultra Sun, Pokémon Ultra Moon		ok. nwm	szt. 1	date: 17-11-2017
+remake'i Gen III: Pokémon Omega Ruby, Pokémon Alpha Sapphire		ok. nwm	szt. 1	date: 21-11-2014
+
+---Nintendo Switch---
+
+Pokémon Legends: Arceus		ok. 200zl	szt. 1	date: 28-01-2022
+remake'i Gen IV: Pokémon Brilliant Diamond		ok. 180zl	szt. 1	date: 19-11-2021
+remake'i Gen IV: Pokémon Shining Pearl		ok. 180zl	szt. 1	date: 19-11-2021
